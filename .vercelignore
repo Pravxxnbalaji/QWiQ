@@ -1,0 +1,15 @@
+.env
+.env.*
+.venv/
+.vercel/
+__pycache__/
+**/__pycache__/
+*.sqlite*
+*.db
+data/
+private-snapshots/
+tests/
+requirements-dev.txt
+run_local.py
+migrate_auth.py
+owner-access.sql

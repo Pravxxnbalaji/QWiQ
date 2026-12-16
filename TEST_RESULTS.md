@@ -1,0 +1,2 @@
+# v26 checks
+Passed local JavaScript tests and script parsing, password registration and login, legacy endpoint rejection, session revocation, staff access, checkout, order tracking, catalogue search, photo import and mocked Google login tests. The API tests use a disposable SQLite database. The Android archive passed the included v2 signature, package integrity, alignment and checksum checks. No physical Android installation, production deployment or live PostgreSQL validation was performed.

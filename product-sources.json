@@ -1,0 +1,902 @@
+{
+ "existing": [
+  {
+   "searchResult": "https://fashiontechnews.zozo.com/en/research/nike_on_air",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://ie.sportsdirect.com/adidas-womens-duramo-everyday-neutral-road-running-shoes-211662",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.kickscrew.com/products/puma-court-white-vapor-gray-gold-405348-01",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.rubbermonkey.com.au/Music-Audio/Headphones/Sony-WHCH720N-Wireless-Headphones-Black",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://shopee.com.br/Fone-de-Ouvido-J.B.L-BT510-Bluetooth-Sem-Fio-Conforto-e-Qualidade-para-iPhone-e-Android.-i.645131708.23493668763",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.addmecart.com/shop/mobile-%26-accessories/wireless-headphones/boat-rockerz-400-bluetooth-on-ear-headphones-with-mic-with-upto-8-hours-playback",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.esfera.com.vc/p/smartwatch-samsung-galaxy-watch-active-preto-40mm-4gb/e100610684",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.giftstoindia24x7.com/i/smw-noise-pulse-smart-watch",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.amazfit.jp/products/amazfit-cheetah-pro",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.americantourister.at/de/urban-groove-rucksack-schwarz/146368-1041.html",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://wildcraft.com/daypack-30-techpack-11406-green",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://skybags.co.in/products/skybags-campus-05-laptop-backpack-navy-blue",
+   "check": "New remote candidates; visual check pending"
+  },
+  {
+   "searchResult": "https://itechstore.co.in/",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.sears.com.mx/producto/3908431",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://2droida.ru/product/oneplus-ace-racing-edition-12256gb-blue-siniy-cn",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.canon.com.au/cameras/eos-r8-mark-ii",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.districtcamera.com/products/sony-zv-1f-vlogging-camera-black",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://soycristinanavarro.es/camaras-digitales-estetica-retro",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.zps.si/testi/izdelek/lenovo-ideapad-5-pro-16-inch-gen-8-4869",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.acerid.com/berita-teknologi/spesifikasi-acer-aspire-3-slim",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.pcgamer.com/asus-rog-strix-scar-16-2023-review-benchmarks/",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.dell.com/en-us/shop/dell-laptops/dell-pro-precision-5-series-16-laptop/spd/dell-pro-precision-pw516261-laptop",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.hp.com/fr-fr/shop/product.aspx?id=7q9j5ea&opt=abf&sel=dtp",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://in.store.asus.com/rog-tower-gaming-desktop-g700tf-09285k047ws.html",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.lenovo.com/gb/en/c/workstations/medical-science-industry/",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://lntsufin.com/product/logitech-mouse-wireless-optical-6-x-4-x-10-cm/15919-525",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.anker.com/ca/products/a83d2-usb-c-hub-7-in-1",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://redragon.com/products/redragon-k671-104-key-mechanical-gaming-keyboard-us-layout",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.lg.com/de/monitore/fhd-qhd/24mp400-b/",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.blankclothing.com.au/mercy-mens-heavyweight-cotton-comfort-crew-neck-tee/",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.levi.com/ME/en/clothing/men/jeans/straight/551z-authentic-straight-jeans/p/247670071",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://in.puma.com/in/en/pd/small-logo-tr-mens-hoodie/680798",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://peterengland.abfrl.in/p/men-white-slim-fit-formal-shirt-39632645.html",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.bata.com/my/bata-comfit-women-sandals-521D_105618151535W.html",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://relaxofootwear.com/products/sandals-for-men-ss-818-ss-818-olhn",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://shop.sportsbasement.com/products/adilette-comfort-1?srsltid=AfmBOop0e_xI0Yj39sFyAHw9bbL977OGcbcfE71bGoo8zhmzJ8b9h33m",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.jiomart.com/p/groceries/bic-cello-pinpoint-blue-lightweight-grip-ball-pens-set-of-10-best-for-students/603920305",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.firstcry.com/pentonic/pentonic-multicolor-gel-pen-with-hard-box-case-set-of-12-pens-0-6-mm-1-0-mm-tip-pack-of-2/15733126/product-detail",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.ubuy.co.in/product/3VN58WJZC-classmate-long-notebook-a4-soft-cover-140-pages-single-line-pack-of-6",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.jiomart.com/p/groceries/glimmer-safety-pin-30-pcs-medium-30-pcs-large/590034242",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://gcc.luluhypermarket.com/en-ae/kangaro-stapler-le-10/p/882663",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.jiomart.com/p/groceries/classmate-soft-cover-graph-book-32-pages-28-x-22-cm-1-mm-square-single-line/608878809",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.milton.in/products/super-stainless-steel-bottle",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.rasoishop.com/products/cello-duro-swift-tuff-steel-water-bottle-with-durable-dtp-coating-1-pc",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.decathlon.in/p/8798179/easy-locking-cap-water-bottle-bpa-free-0-8-litre-teal-blue",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://mydukaan.io/joshi391/products/prestige-1-5l-electric-kettle",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://blinkit.com/prn/philips-home-28906-induction-cooktop-hd499500/prid/566944",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.milton.in/products/pro-lunch",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.depop.com/products/vicmonrealv-engineering-mathematics-by-ka-stroud/",
+   "check": "Illustrative subject or variety; exact title or assortment unverified"
+  },
+  {
+   "searchResult": "https://thepihut.com/products/automate-the-boring-stuff-with-python-workbook?srsltid=AfmBOoqjf5xZtv42bduyYjhuPDnSI5zPy1cO91iidgVP1OpWMc0GSVGD",
+   "check": "Illustrative subject or variety; exact title or assortment unverified"
+  },
+  {
+   "searchResult": "https://www.testequipmentdepot.com/global-specialties-gsc-2311a-electronics-fundamentals-student-lab-manual.html",
+   "check": "Illustrative subject or variety; exact title or assortment unverified"
+  },
+  {
+   "searchResult": "https://www.bunnings.com.au/decathlon-5-mm-grippy-and-comfortable-gentle-yoga-mat-dark-blue-one-size_p1132203",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.powermaxfitness.net/commercial-use/weight-bars/bpda-24b-adjustable-dumbbells-set-of-2-pd-1018.html",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.directbadminton.co.uk/badminton-rackets/yonex",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.xmpow.com/products/mpow-ca032e-car-phone-mount-with-extendable-arm",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.portronics.com/products/car-power-80",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://bindingsource.com/scotch-brite-reg-high-performance-cloth-2011-blu-50-cloths-box?srsltid=AfmBOopZ7XqPJu1i6MpPzDXxwAtEIzuW1zoUjG2gfS3oEGaCyHANlhUX",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://clicks.co.za/himalaya_gentle-hydrating-face-wash-150ml/p/253257",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://storezura.com/ZgdzpY?srsltid=AfmBOopKj8S-b-xf3lezA6bzCInnMozLYQSOCSmWWzfqS6AjcOX2J_b8",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://commercial.appliancesonline.com.au/p/philips-allinone-series-5000-mg592015",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.bigbasket.com/pd/40355961/quaker-rolled-oats-1-kg/",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://theindianshelf.co.uk/products/india-gate-classic-basmati-rice-1kg",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.tatatea1868.com/collections/tea-gift-sets",
+   "check": "Illustrative subject or variety; exact title or assortment unverified"
+  },
+  {
+   "searchResult": "https://www.bosch-diy.com/be/fr/p/set-de-8-tournevis-de-precision-1600a02z9m",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://mastech.bg/en/products/digital-multimeter-with-usb-ms8250d",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.soldermall.com/products/SSDK-Soldron-Soldering-and-Desoldering-Kit.aspx",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.ryans.com/logitech-f310-game-pad",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://hyperx.com/products/hyperx-cloud-gaming-headset",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.theprofpc.com/shop/redragon-p031-flick-gaming-mouse-pad-mat-large",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.manualslib.com/manual/2768259/Espressif-Esp32-Devkitc-V4.html",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://forum.arduino.cc/t/invalid-readings-from-dht11-sensor/1128927",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.murkyrobot.com/catalogo/protoboard-830-puntos",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://robodo.in/products/560-pieces-jumper-wire-kit-14-lengths-assorted-preformed-breadboard-jumper-wire-with-free-box",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://ferramentasdachina.com.br/sensor-de-umidade-do-solo-010v-higrometro-eletrico-para-teste-de-condutividade-do",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://shop.silocitylabs.com/products/0-96-inch-12864-128x64-oled-lcd-display-board-module-i2c-iic-ssd1306-driver-4-pins",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://ayoubcomputers.com/usb-a-male-to-usb-a-male-cable-1-5m/?srsltid=AfmBOorsUV7gDJYso637SB4PAZl5ACJzBvw7TKIh4eu-U-hV2SnxWn6N",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.ebay.ca/itm/235109878528",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.elektormagazine.fr/raspberry-pi-5",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.digikey.co.uk/en/products/detail/ai-thinker/RA-02/16688840",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.ankerjapan.com/products/a110e",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.portronics.com/products/konnect-x-60w-type-c-to-type-c-2m",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.bigw.com.au/brands/jbl",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.mercadolibre.com.co/samsung-galaxy-s25-128gb-silver-shadow/p/MCO45520462",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.hendel.com/celular-galaxy-s25-256gb-silver.html",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://tienda.movistar.com.mx/moto-g06-128-gb-verde.html?cacses=1&category=62&renovaciones=1",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://avventuramamma.it/orsacchiotto/",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://www.chicco.in/products/natural-feeling-slow-flow-baby-bottle-0-month-onwards-150ml-blue",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://midoconcept.com/products/butaca-negra-iconica-anos-50-copia",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://eu.cotopaxi.com/es",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  },
+  {
+   "searchResult": "https://skmei-watches.com/products/skmei-2140-digital-watches",
+   "check": "Visually inspected local image; representative, not SKU verified"
+  }
+ ],
+ "expanded": [
+  {
+   "name": "Logitech MX Master 3S wireless mouse",
+   "reference": "https://support.logi.com/hc/en-in/articles/31605553413783-Specification-MX-Master-3S-Bluetooth-Edition",
+   "images": [
+    {
+     "url": "https://ddtech.mx/assets/uploads/9b10019b6cd3cdb816926b6450b1ce31.jpg",
+     "listing": "https://ddtech.mx/producto/mouse-inalambrico-logitech-mx-master-3s-gris-palido-910-006562?id=11844"
+    },
+    {
+     "url": "https://i5.walmartimages.com/asr/40c02b79-caed-40d0-a643-0d0fe252735a.ba915024b94244becf78d094df73a434.jpeg",
+     "listing": "https://www.ubuy.co.in/product/558U80ECG-logitech-mx-master-3s-performance-wireless-mouse-pale-gray-with-usb-3-0-hub"
+    },
+    {
+     "url": "https://img.mezha.ua/mezhaprod/system/MediaPhoto/photo/L/o/190973/Logitech-MX-Master-3S-14.jpg",
+     "listing": "https://mezha.ua/en/reviews/logitech-mx-master-3s-review-perfect-ergonomics/"
+    }
+   ]
+  },
+  {
+   "name": "Logitech K380 Bluetooth keyboard",
+   "reference": "https://support.logi.com/hc/en-sg/articles/360023464473-K380-Technical-Specifications",
+   "images": [
+    {
+     "url": "https://cdn-images.av-iq.com/products/enlarge/920-007558.png",
+     "listing": "https://avproducts.acuityav.com/avcat/ctl19023/index.cfm?manufacturer=logitech&product=920-007558"
+    },
+    {
+     "url": "https://i5.walmartimages.com/seo/Logitech-K380-Multi-Device-Bluetooth-Keyboard-Black_a053303c-b5fd-45e3-8f10-72ad2c57b78e_1.99de7ff48dd9d63b15e848e9aef53889.jpeg",
+     "listing": "https://www.walmart.com/ip/184934829"
+    },
+    {
+     "url": "https://cdn.neowin.com/news/images/uploaded/2022/10/1666614582_logitech_k380.jpg",
+     "listing": "https://www.neowin.net/deals/save-40-on-logitechs-compact-k380-multi-device-keyboard/"
+    }
+   ]
+  },
+  {
+   "name": "Logitech C920 HD Pro webcam",
+   "reference": "https://support.logi.com/hc/en-gb/articles/17368441997847-C920-Technical-Specifications",
+   "images": [
+    {
+     "url": "https://www.logitechstore.com.br/media/catalog/product/cache/105e6f420716e0751863c4b81f527d17/c/9/c920.png",
+     "listing": "https://www.logitechstore.com.br/camera-webcam-full-hd-logitech-c920/?srsltid=AfmBOopZC_uremIaihDpOO2ITgW0lYInpdcKxOyw1612GHaUreG885q0"
+    },
+    {
+     "url": "https://www.logitechstore.com.br/media/catalog/product/cache/105e6f420716e0751863c4b81f527d17/c/9/c920-3.png",
+     "listing": "https://www.logitechstore.com.br/camera-webcam-full-hd-logitech-c920/"
+    },
+    {
+     "url": "https://sitem.ssgcdn.com/80/87/21/item/1000326218780_i1_750.jpg",
+     "listing": "https://www.ssg.com/item/itemView.ssg?itemId=1000326218780"
+    }
+   ]
+  },
+  {
+   "name": "Sony WH-1000XM5 headphones",
+   "reference": "https://www.sony.co.in/electronics/headband-headphones/wh-1000xm5/specifications",
+   "images": [
+    {
+     "url": "https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/original/sony/493179246/0/DT8Y97SvpD-hU5uK9x_Ek-Sony-WH-1000XM5-BT-HeadPhone-Black-493179246-i-1-1200Wx1200H.jpeg",
+     "listing": "https://www.reliancedigital.in/product/sony-wh-1000xm5-bluetooth-headphone-with-30-hours-battery-life-black-l88xiz"
+    },
+    {
+     "url": "https://cdn.tanguay.ca/images/products/1920px/0798192.jpg",
+     "listing": "https://www.tanguay.ca/fr/prod2/28/electronique/BEAT/ecouteurs-haut-parleurs-et-audio/RA/ecouteurs-et-casques-decoute/I00C/casques-decoute-sans-fil/0798192/WH1000XM5S/"
+    },
+    {
+     "url": "https://bizweb.dktcdn.net/thumb/1024x1024/100/340/129/products/wh1000xm5-midnightblue-2-cuongphanvn.jpg?v=1714306049613",
+     "listing": "https://cuongphan.vn/tai-nghe-sony-wh-1000xm5-chong-on-chu-dong-anc"
+    }
+   ]
+  },
+  {
+   "name": "Sony WF-1000XM5 earbuds",
+   "reference": "https://www.sony.co.in/electronics/support/wireless-headphones-bluetooth-headphones/wf-1000xm5/specifications",
+   "images": [
+    {
+     "url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/headphone/p/2/v/wf-1000xm5-sony-enriched-transparent-original-imagtak4zdhzhffc.png?q=70",
+     "listing": "https://www.flipkart.com/sony-wf1000xm5-szin-bluetooth/p/itm86886b74b3256"
+    },
+    {
+     "url": "https://gibbyselectronicsupermarket.ca/cdn/shop/files/Sony-WF-1000XM5.1.jpg?v=1703100409",
+     "listing": "https://gibbyselectronicsupermarket.ca/products/sony-wf-1000xm5-wireless-noise-cancelling-headphones-black"
+    },
+    {
+     "url": "https://www.jbhifi.co.nz/cdn/shop/files/427899-Product-0-I-638917031818109851.jpg?v=1756111504",
+     "listing": "https://www.jbhifi.co.nz/products/sony-wf-1000xm5-true-wireless-noise-cancelling-earbuds-black"
+    }
+   ]
+  },
+  {
+   "name": "JBL Flip 6 Bluetooth speaker",
+   "reference": "https://in.jbl.com/FLIP-6-.html",
+   "images": [
+    {
+     "url": "https://cdn.mos.cms.futurecdn.net/nTCa3E2gpZuQZ75jeevifH.jpg",
+     "listing": "https://www.tomsguide.com/audio/bluetooth-speakers/jbl-flip-6-vs-sony-ult-field-1"
+    },
+    {
+     "url": "https://www.bigw.com.au/medias/sys_master/images/images/hd2/hd2/150221159464990.jpg",
+     "listing": "https://www.bigw.com.au/product/jbl-flip-6-portable-bluetooth-speaker-black-/p/9904220874"
+    },
+    {
+     "url": "https://cdn11.bigcommerce.com/s-2cvjcuc0hg/images/stencil/1280x1280/products/28313/7629043/ImageHttpHandler.ashx_operationcode_1%26productcode_2220002028%26imageorder_0%26thumbnailsize_1200%26usercode_421%26ip_80.90.95__29430.1737222108.jpg?c=1",
+     "listing": "https://www.trony.it/audio-hifi/jbl-flip-6-black-2220002028/"
+    }
+   ]
+  },
+  {
+   "name": "JBL Go 4 Bluetooth speaker",
+   "reference": "https://www.jbl.com/GO-4.html/",
+   "images": [
+    {
+     "url": "https://www.jbl.com.mx/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4b7e6f14/JBL_GO_4_3_4_LEFT_BLUE_48173_x1.png?sh=1605&sw=1605",
+     "listing": "https://www.jbl.com.mx/bluetooth-speakers/GO-4.html"
+    },
+    {
+     "url": "https://jblonlinestore.com.my/cdn/shop/files/BlueGO_4_8e599a36-97ce-4ed8-bd5e-250bb12e6863_large.png?v=1724314696",
+     "listing": "https://jblonlinestore.com.my/products/jbl-go-4-ultra-portable-bluetooth-speaker"
+    },
+    {
+     "url": "https://image.biccamera.com/img/00000012809245_A01.jpg",
+     "listing": "https://www.biccamera.com/bc/item/12809258/"
+    }
+   ]
+  },
+  {
+   "name": "Apple iPhone 15",
+   "reference": "https://support.apple.com/en-in/111831",
+   "images": [
+    {
+     "url": "https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/original/Mk6FLbkBL0-apple-iphone-15-128gb-blue-493839312-i-1-1200wx1200h.jpeg",
+     "listing": "https://www.reliancedigital.in/product/apple-iphone-15-128gb-blue-lmiqm7-7533785"
+    },
+    {
+     "url": "https://img-prd-pim.poorvika.com/product/apple-iphone-15-Pink-128gb-front-back-view.png",
+     "listing": "https://www.poorvika.com/apple-iphone-15-pink-128gb/p"
+    },
+    {
+     "url": "https://cdn.salla.sa/rjbNQ/ndeImZGRRsVEm4hGaj9ttg00Znlwn7lxNLbhWTDS.png",
+     "listing": "https://al-hazmi.net/en/apple-iphone-15-5g-128gb/p375817650?srsltid=AfmBOoq-isOv0FLdxWQ7xQHnYrGidCSnB5FugXUxYQrWVl8XJwaL9Y3X"
+    }
+   ]
+  },
+  {
+   "name": "OnePlus Nord 4 smartphone",
+   "reference": "https://www.oneplus.in/nord-4/specs",
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/61JOYUJbhcL._SL1500_.jpg",
+     "listing": "https://tejasnikumbh.com/product/oneplus-nord-4-5g-mercurial-silver-8gb-ram-256gb-storage/"
+    },
+    {
+     "url": "https://www.teltarif.de/img/arch/2024/kw29/oneplus-nord-4-neuvorstellung-preis-release-metall-1og.jpg",
+     "listing": "https://www.teltarif.de/oneplus-nord-4-neuvorstellung-preis-release-metall/news/96055.html"
+    },
+    {
+     "url": "https://image01-eu.oneplus.net/media/202407/09/e9cd66242298707ec75bd9d8fb3fa0a4.png?x-amz-process=image%2Fformat%2Cwebp%2Fquality%2CQ_80",
+     "listing": "https://www.oneplus.com/de/oneplus-nord-4"
+    }
+   ]
+  },
+  {
+   "name": "Samsung Galaxy S24 Ultra",
+   "reference": "https://api.samsungmobilepress.com/media-assets/galaxy-s24-ultra?tab=specs",
+   "images": [
+    {
+     "url": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/176/17684/17684373.jpg",
+     "listing": "https://www.bestbuy.ca/en-ca/product/bell-samsung-galaxy-s24-ultra-256gb-titanium-grey-monthly-financing/17684373"
+    },
+    {
+     "url": "https://images.samsung.com/is/image/samsung/assets/co/smartphones/galaxy-s24-ultra/buy/S24Ultra-Color-Titanium_Grey_MO_0527_final.jpg",
+     "listing": "https://www.samsung.com/co/smartphones/galaxy-s24-ultra/buy/"
+    },
+    {
+     "url": "https://cdn.cimri.io/image/1000x1000/samsung-galaxy-s24-ultra-5g-512gb-12gb-ram_868811026.jpg",
+     "listing": "https://www.cimri.com/cep-telefonlari/en-ucuz-samsung-galaxy-s24-ultra-5g-512gb-12gb-ram-fiyatlari%2Ca2306001108"
+    }
+   ]
+  },
+  {
+   "name": "Apple MacBook Air M2 13 inch",
+   "reference": "https://support.apple.com/en-in/111867",
+   "images": [
+    {
+     "url": "https://imageservice.asgoodasnew.com/1000/19628/2/title-0000.jpg",
+     "listing": "https://asgoodasnew.de/Apple-MacBooks/MacBook-Air/Apple-MacBook-Air-2022-13-Apple-M2-8-Core-CPU-8-Core-GPU-256-GB-SSD-8-GB-silber.html"
+    },
+    {
+     "url": "https://macfinder.co.uk/wp-content/uploads/2023/01/img-MacBook-Air-13-Inch-11496-scaled.jpg",
+     "listing": "https://macfinder.co.uk/product/2022-apple-macbook-air-13-inch-m2-8gb-512gb-midnight-4/"
+    },
+    {
+     "url": "https://ipowerresale.com/cdn/shop/files/media_0344a927-854b-4d9c-86c2-c28c95659ab4_grande.png?v=1766096275",
+     "listing": "https://ipowerresale.com/products/apple-m2-macbook-air-13-inch-starlight-m2-8gb-ram-256gb-flash-8-core-gpu-grade-a"
+    }
+   ]
+  },
+  {
+   "name": "ASUS ROG Zephyrus G14 laptop",
+   "reference": "https://rog.asus.com/in/laptops/rog-zephyrus/rog-zephyrus-g14-2026-gu405/spec/",
+   "images": [
+    {
+     "url": "https://f00.esfr.pl/foto/2/153099235641/76c192e4f11d6356c17f2f65e203cdf6/asus-laptop-asus-rog-z-r9-16gb-1tb-4060-no-os_1%2C153099235641_5.webp",
+     "listing": "https://www.euro.com.pl/laptopy-i-netbooki/asus-laptop-asus-rog-z-r9-16gb-1tb-4060-no-os_1.bhtml"
+    },
+    {
+     "url": "https://www.wootware.co.za/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/a/s/asus-ga403ui-grey-2.jpg",
+     "listing": "https://www.wootware.co.za/asus-ga403ui-o93210g0w-rog-zephyrus-g14-2024-amd-ryzen-9-8945hs-5-20ghz-8-core-14-wqxga-2880x1800-120hz-oled-glossy-32gb-on-board-lpddr5x-6400-nvidia-geforce-rtx-4070-8gb-gddr6-1tb-m-2-nvme-ssd-windows-11-home-eclipse-gray-laptop.html"
+    },
+    {
+     "url": "https://notebookspec.com/storage/notebook/13260-1.png",
+     "listing": "https://notebookspec.com/notebook/13260-asus-rog-zephyrus-g14-ga403uv-qs121ws.html"
+    }
+   ]
+  },
+  {
+   "name": "Canon EOS R100 mirrorless camera",
+   "reference": "https://cam.start.canon/en/C015/manual/html/UG-11_Reference_0080.html",
+   "images": [
+    {
+     "url": "https://zintec.pe/cdn/shop/files/Camara_Canon_Mirrorless_EOS_R100_Lente_RF_18-45mm_Maletin_Memoria_64GB_Combo_zintec.webp?v=1771903499&width=1000",
+     "listing": "https://zintec.pe/products/camara-canon-mirrorless-eos-r100-lente-rf-s-18-45mm-f-4-5-6-3-is-stm"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/81xbkgbOVdL._AC_SL1500_.jpg",
+     "listing": "https://www.ubuy.com.es/en/product/J9MOHJ3QK-eos-r100-mirrorless-camera-with-canon-rf-s-18-45mm-f-4-5-6-3-is-stm-lens-kit-with-canon-shoulder-bag"
+    },
+    {
+     "url": "https://s3n.cashify.in/cashify/store/product/74186c97fd084e5ea6b43c31c904ca97.png",
+     "listing": "https://www.cashify.in/buy-refurbished-dslr-camera/renewed-canon-r100-mirrorless"
+    }
+   ]
+  },
+  {
+   "name": "Fujifilm Instax Mini 12 instant camera",
+   "reference": "https://www.instax.com/mini_12/en/spec/",
+   "images": [
+    {
+     "url": "https://www.kjell.com/cdn-cgi/image/width%3D700%2Cheight%3D700%2Cfit%3Dpad%2Cformat%3Dauto/globalassets/productimages/880042_22880.jpg",
+     "listing": "https://nelo.no/produkt/fujifilm-instax-mini-12-instantkamera"
+    },
+    {
+     "url": "https://www.audiophil-foto.de/media/8d/a2/55/1682079642/fujifilm_instax_mini_12_mintgraen_18227.jpg?ts=1682079642",
+     "listing": "https://www.audiophil-foto.de/Fujifilm-Instax-Mini-12-Mint-Green/4547410489088"
+    },
+    {
+     "url": "https://www.123tinta.es/image/Fujifilm_instax_mini_12_c%C3%A1mara_instant%C3%A1nea_blanco_16806121_150854_m6_big.jpg",
+     "listing": "https://www.123tinta.es/Fujifilm-instax-mini-12-camara-instantanea-blanco-16806121-i90495.html"
+    }
+   ]
+  },
+  {
+   "name": "Sony Alpha a6400 mirrorless camera",
+   "reference": "https://www.sony.co.in/interchangeable-lens-cameras/products/ilce-6400",
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/41RrnqoR3wL._SL500_.jpg",
+     "listing": "https://www.digitalcameraworld.com/buying-guides/sony-a6000-vs-a6100-vs-a6300-vs-a6400-vs-a6500-vs-a6600-how-do-you-choose"
+    },
+    {
+     "url": "https://cdn.rubbermonkey.com/ProductImage/840/144784.jpg/sony-alpha-a6400-mirrorless-digital-camera-with-16-50mm-lens-black.jpg",
+     "listing": "https://www.rubbermonkey.co.nz/Photography/Cameras/Sony-Alpha-a6400-Mirrorless-Digital-Camera-with-16-50mm-Lens-Black"
+    },
+    {
+     "url": "https://artscameras.com/cdn/shop/files/h7jeun4gvci0drjak5pa.jpg?v=1738012970&width=1500",
+     "listing": "https://artscameras.com/products/sony-a6400-mirrorless-camera"
+    }
+   ]
+  },
+  {
+   "name": "Nike Air Force 1 07 sneakers",
+   "reference": "https://www.nike.in/nike-air-force-1-07-men-s-shoes/p/26000149",
+   "images": [
+    {
+     "url": "https://www.nike.ae/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dwb391d4fa/nk/4e7/a/b/0/5/b/4e7ab05b_409d_4871_9806_0ce1726d3365.jpg?sh=2000&sm=fit&sw=2000",
+     "listing": "https://www.nike.ae/en/air-force-1-07-mens-shoes/NKCW2288-111.html"
+    },
+    {
+     "url": "https://i.pinimg.com/originals/4f/83/69/4f836995022eb3dfc34426443106fd46.jpg",
+     "listing": "https://in.pinterest.com/pin/nike-air-force-1-07-white-white-white--980236675116137724/"
+    },
+    {
+     "url": "https://media.sivasdescalzo.com/media/catalog/product/C/W/CW2288-111_sivasdescalzo-Nike-Air_Force_1_07-1658840640-2.jpg?format=auto&optimize=high&q=40&width=1920",
+     "listing": "https://www.sivasdescalzo.com/en/p/air-force-1-07-cw2288-111"
+    }
+   ]
+  },
+  {
+   "name": "Adidas Samba OG sneakers",
+   "reference": "https://www.adidas.co.in/samba-og-shoes/JR0910.html?forceSelSize=13.5",
+   "images": [
+    {
+     "url": "https://imagescdn.thecollective.in/img/app/product/1/1029482-14460525.jpg",
+     "listing": "https://www.thecollective.in/p/men-cloud-white-samba-og-shoes-1029482.html"
+    },
+    {
+     "url": "https://res.cloudinary.com/dtc2q8arn/image/upload/v1744892607/Batch%208/JH8797/JH8797_1_FOOTWEAR_Photography_Side_Lateral_Center_View_grey_mctxuo.jpg",
+     "listing": "https://www.adidas.com/ng/samba-og-shoes/4067904541714"
+    },
+    {
+     "url": "https://kicktheory.com/cdn/shop/files/B75806_6_FOOTWEAR_Photography_FrontLateralTopView_white.jpg?v=1685544274",
+     "listing": "https://kicktheory.com/products/b75806?variant=42714561052843"
+    }
+   ]
+  },
+  {
+   "name": "Puma Suede Classic sneakers",
+   "reference": "https://in.puma.com/in/en/pd/suede-classic-sneakers/399781?swatch=15",
+   "images": [
+    {
+     "url": "https://www.prodirectsport.com/cdn/shop/files/241640_main.jpg?v=1774359771&width=1065",
+     "listing": "https://www.prodirectsport.com/products/puma-suede-classic-black-white-trainers-mens-shoes-241640"
+    },
+    {
+     "url": "https://img.brandshop.ru/cache/products/3/399781-01-3_1104x1104.webp",
+     "listing": "https://brandshop.ru/goods/494994/399781-01/"
+    },
+    {
+     "url": "https://ar-sa.sssports.com/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw8460169b/sss/SSS2/P/M/3/9/9/SSS2_PM39978101_4067979841382_2.jpg?sh=700&sm=fit&sw=700",
+     "listing": "https://ar-sa.sssports.com/puma-mens-suede-classic-shoes/PM39978101.html?srsltid=AfmBOoojuoRhFzaa7uJ7qzuQGlnzmvKrbjoS1YpPxg25SXSsd2yZK3hz"
+    }
+   ]
+  },
+  {
+   "name": "Adidas Adilette Aqua slides",
+   "reference": "https://www.adidas.co.in/adilette-aqua-slides/JI1405.html",
+   "images": [
+    {
+     "url": "https://contents.mediadecathlon.com/m14450410/k%2413100699ee255764f78ac9c07b34142e/picture.jpg?f=3000x0&format=auto",
+     "listing": "https://www.decathlon.fr/p/mp/adidas/claquettes-adidas-adilette-aqua/_/R-p-1a8c71c8-eeac-43ce-a415-8a0d7b027d77"
+    },
+    {
+     "url": "https://www.bfgcdn.com/1500_1500_90/025-0452/adidas-adilette-aqua-sandals-detail-6.jpg",
+     "listing": "https://www.bergfreunde.eu/adidas-adilette-aqua-sandals/"
+    },
+    {
+     "url": "https://assets.adidas.com/images/w_1880%2Cf_auto%2Cq_auto/aaf285289cb44714a7acac0800d5e59f_9366/FY8047_01_standard.jpg",
+     "listing": "https://www.adidas.ae/en/adilette-aqua-slides/FY8047.html"
+    }
+   ]
+  },
+  {
+   "name": "Casio F-91W digital watch",
+   "reference": "https://www.casio.com/in/watches/casio/product.F-91W-1/",
+   "images": [
+    {
+     "url": "https://www.casio.com/content/experience-fragments/casio/ja/feature/timepiece/watch/casio_collection/f-91w/lineup_gallery/master/_jcr_content/root/container_718848512_/container/container/container_1179616283/container_805702976_/image.casiocoreimg.jpeg/1742353026650/f-91w-1.jpeg",
+     "listing": "https://www.casio.com/jp/watches/casio/casio-collection/products/standard/f-91w/"
+    },
+    {
+     "url": "https://altussv.com/cdn/shop/files/1_14472512-f073-41f2-b1d9-19a7f89cf4e9.png?v=1774475226",
+     "listing": "https://altussv.com/products/reloj-de-lujo-digital-tono-negro-casio-f91w-2"
+    },
+    {
+     "url": "https://spectrum.ieee.org/media-library/the-casio-f-91w.jpg?coordinates=271%2C0%2C271%2C0&height=1000&id=25590045&width=750",
+     "listing": "https://spectrum.ieee.org/the-consumer-electronics-hall-of-fame-casio-f91w-wristwatch"
+    }
+   ]
+  },
+  {
+   "name": "Casio AE-1200WH digital watch",
+   "reference": "https://www.casio.com/in/watches/casio/product.AE-1200WH-1AV/",
+   "images": [
+    {
+     "url": "https://www.casio.com/content/dam/casio/product-info/locales/us/en/timepiece/product/watch/A/AE/AE1/AE-1200WH-1AV/us-assets/AE-1200WH-1AV_Seq1.png.transform/main-visual-sp/image.png",
+     "listing": "https://www.casio.com/us/watches/casio/product.AE-1200WH-1AV/"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/ucgAAOSwsGdlbaSi/s-l1200.jpg",
+     "listing": "https://www.ebay.co.uk/p/1175710032"
+    },
+    {
+     "url": "https://img14.360buyimg.com/pop/s500x500_jfs/t1/247717/37/6776/97433/660b70deFb234344b/2baf858834cb6deb.jpg",
+     "listing": "https://best.pconline.com.cn/youhui/15951917.html"
+    }
+   ]
+  },
+  {
+   "name": "Amazfit Bip 5 smartwatch",
+   "reference": "https://in.amazfit.com/collections/smart-watch-price/products/amazfit-bip-5",
+   "images": [
+    {
+     "url": "https://amazfit.com.my/wp-content/uploads/2025/06/Bip-5-45-white.png",
+     "listing": "https://amazfit.com.my/product/amazfit-bip-5/"
+    },
+    {
+     "url": "https://it.amazfit.com/cdn/shop/files/Bip5black.jpg?v=1690257020",
+     "listing": "https://it.amazfit.com/products/amazfit-bip-5"
+    },
+    {
+     "url": "https://tw.amazfit.com/cdn/shop/files/Bip5-A.jpg?v=1749288178&width=1024",
+     "listing": "https://tw.amazfit.com/products/amazfit-bip-5"
+    }
+   ]
+  },
+  {
+   "name": "Samsung Galaxy Watch6 Classic",
+   "reference": "https://www.samsungmobilepress.com/articles/samsung-galaxy-watch6-and-galaxy-watch6-classic-inspiring-your-best-self-day-and-night",
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/71sRBqqrOpL._SL1500_.jpg",
+     "listing": "https://www.amazon.in/Samsung-Galaxy-Classic-Compatible-Android/dp/B0CCV8DBFH"
+    },
+    {
+     "url": "https://www.jbhifi.com.au/cdn/shop/products/654751-Product-0-I-638307593402872798.jpg?v=1695162618",
+     "listing": "https://www.jbhifi.com.au/products/samsung-galaxy-watch6-classic-43mm-silver"
+    },
+    {
+     "url": "https://www.samsungmobilepress.com/file/1DE976DD6B748D0D19A3DF6D711B9A49CC0FF87DD7982E550F6CC6A41752908C369B409DB7AA05632564CBCA6EDC9CE7EFA86CF607B7ABE1C8C05D52A068065615C6CE14D7C7AB7D8FCB957215ECD594C59035750A21E3B6FCD89FB6FDB8A5ECFB387392AC1651FEA7FE4D8814C808723746F26F467B3A41D3EDEBEADA48C788FCABEE8B22FFF5D35AE9965FBDFAE629",
+     "listing": "https://www.samsungmobilepress.com/media-assets/galaxy-watch6-classic"
+    }
+   ]
+  },
+  {
+   "name": "Milton Duo DLX 1000 Thermosteel bottle",
+   "reference": "https://www.milton.in/products/duo-deluxe-thermosteel-water-bottle?_fid=edbfb20ae&_pos=4&_ss=c&variant=42401666072676",
+   "images": [
+    {
+     "url": "https://atozhomeappliances.com/cdn/shop/files/61c-GtJ_0eL._SL1500.jpg?v=1740214766",
+     "listing": "https://atozhomeappliances.com/products/milton-duo-dlx-1000-thermosteel-24-hours-hot-and-cold-water-bottle-1-litre-silver"
+    },
+    {
+     "url": "https://atozhomeappliances.com/cdn/shop/files/71B3gzmx3OL._SL1500.jpg?v=1740214805&width=1946",
+     "listing": "https://atozhomeappliances.com/products/milton-duo-dlx-1000-thermosteel-24-hours-hot-and-cold-water-bottle-1-litre-silver"
+    },
+    {
+     "url": "https://apnidukaan.com/cdn/shop/files/61Yo_0NJcnL._SL1500.jpg?v=1744108219&width=1500",
+     "listing": "https://apnidukaan.com/products/duo-deluxe-thermosteel-water-bottle-1000ml"
+    }
+   ]
+  },
+  {
+   "name": "Philips HD9200 air fryer",
+   "reference": "https://www.philips.co.in/c-p/HD9200_90/3000-series-airfryer",
+   "images": [
+    {
+     "url": "https://www.cf-dam.vbs.versuni.com/adaptivemedia/rendition?format=webp&height=2048&id=06b7337e0d2d42bc1c2c45325987defdfa3ed980&width=2048",
+     "listing": "https://www.home-appliances.philips/fr/fr/p/HD9200_90"
+    },
+    {
+     "url": "https://cf.shopee.co.th/file/59fb62d5bec8f59b4a76392cb40fc908",
+     "listing": "https://thaipick.com/product/shopee/3719926"
+    }
+   ]
+  },
+  {
+   "name": "Prestige PIC 20 induction cooktop",
+   "reference": "https://m.media-amazon.com/images/I/C1vLXqf2wtL.pdf#page=18",
+   "images": [
+    {
+     "url": "https://www.motabhaielectronics.com/cdn/shop/files/WebsiteProductCatalog_7db15d21-4230-4f33-b1a4-e97e792d10c7.jpg?v=1719501594",
+     "listing": "https://www.motabhaielectronics.com/products/prestige-20-0"
+    },
+    {
+     "url": "https://mahajanelectronics.com/cdn/shop/files/3_9e529d2c-53aa-4a17-8a76-c61973614838.jpg?v=1773566917&width=1500",
+     "listing": "https://mahajanelectronics.com/products/prestige-pic-20-1600w-induction-cooktop-automatic-whistle-counter-indian-menu"
+    },
+    {
+     "url": "https://cdn.dmart.in/images/products/JUL180000223xx26JUL22_4_B.jpg",
+     "listing": "https://www.dmart.in/product/prestige-induction-cooktop-pic-200-pdoublebedsheet0pres3xx221019"
+    }
+   ]
+  },
+  {
+   "name": "Raspberry Pi Pico W microcontroller board",
+   "reference": "https://pip-assets.raspberrypi.com/categories/686-raspberry-pi-pico-w/documents/RP-008312-DS-3-pico-w-datasheet.pdf?disposition=inline#page=5",
+   "images": [
+    {
+     "url": "https://cdn.mauser.pt/large/product_image/2022/179/b13a21bdba813e4b06b078fd70f93a63_095-0597_3.jpg",
+     "listing": "https://mauser.es/095-0597/raspberry-pi-sc0918-microcontrolador-raspberry-pi-pico-w-c-wifi"
+    },
+    {
+     "url": "https://www.az-delivery.uk/cdn/shop/products/raspberry-pi-pico-w-rp2040-mikrocontroller-board-wifi-wlan-mit-stiftleisten-523242.jpg?v=1679399142&width=1500",
+     "listing": "https://www.az-delivery.uk/products/raspberry-pi-pico-w"
+    },
+    {
+     "url": "https://cdn.shopify.com/s/files/1/0254/1191/1743/products/5345_large-raspberry-pi-pico-wh-wireless-headers_1024x.jpg?v=1656591785",
+     "listing": "https://kitronik.co.uk/products/5345-raspberry-pi-pico-wh-wireless-with-header"
+    }
+   ]
+  },
+  {
+   "name": "Arduino UNO R4 WiFi board",
+   "reference": "https://docs.arduino.cc/hardware/uno-r4-wifi?queryID=1391c4efeefa39fa43bdcb067feea959",
+   "images": [
+    {
+     "url": "https://store-usa.arduino.cc/cdn/shop/files/ABX00087_00.front_1200x900.jpg?v=1727106550",
+     "listing": "https://store-usa.arduino.cc/products/uno-r4-wifi"
+    },
+    {
+     "url": "https://thepihut.com/cdn/shop/files/arduino-uno-r4-wifi-arduino-abx00087-40630939353283.jpg?v=1688138774&width=800",
+     "listing": "https://thepihut.com/collections/official-arduino-boards"
+    },
+    {
+     "url": "https://robocraze.com/cdn/shop/files/9_3a98ca57-fbc9-4c2b-a0f9-fb8b58f73bfc.png?v=1743773206&width=713",
+     "listing": "https://robocraze.com/products/original-arduino-uno-ek-r4-wifi-made-in-india"
+    }
+   ]
+  },
+  {
+   "name": "Sony DualSense wireless controller",
+   "reference": "https://www.playstation.com/content/dam/global_pdc/en-in/corporate/support/manuals/accessories/ps5-accessories/dualsense-wireless-controller-cfi-zct1w/bond-6a/CFI-ZCT2_PS5_Wireless%20Controller_Instruction_Manual%24en-in.pdf#page=1",
+   "images": [
+    {
+     "url": "https://www.pbtech.co.nz/imgprod/G/A/GAMSNY5101.jpg?h=3774555661",
+     "listing": "https://www.pbtech.co.nz/product/GAMSNY5101/Sony-PS5-Playstation-5-DualSense-Wireless-Controll"
+    },
+    {
+     "url": "https://www.gamers-stop.com/cdn/shop/files/PhotoGrid_Plus_1607288454425_704680f3-79d4-40aa-83b0-67ad78f46c92.jpg?v=1683840660",
+     "listing": "https://www.gamers-stop.com/products/copy-of-playstation-5-dualsense-wireless-controller?srsltid=AfmBOorfzBIoTQwNAJYCtdv8DjJIP3n29THxmxgscsEUE1xhOHZc5S_h"
+    },
+    {
+     "url": "https://net2world.se/media/catalog/product/cache/1/thumbnail/600x600/9df78eab33525d08d6e5fb8d27136e95/s/o/sony_playstation_dualsense_-_white_ps5_original_1.jpg",
+     "listing": "https://net2world.se/sony-playstation-dualsense-white-ps5-original"
+    }
+   ]
+  },
+  {
+   "name": "HyperX Pulsefire Haste gaming mouse",
+   "reference": "https://supportcenter.hyperx.com/articles/pulsefire-haste/hyperx-pulsefire-haste-specifications/68d6917a7579af534d677480",
+   "images": [
+    {
+     "url": "https://hyperx.com/cdn/shop/files/hyperx_pulsefire_haste_black_red_3_front_angled.jpg?v=1763563185",
+     "listing": "https://hyperx.com/products/hyperx-pulsefire-haste-gaming-mouse"
+    },
+    {
+     "url": "https://lcdn.altex.ro/media/catalog/product/M/o/Mouse_Gaming_HyperX_Pulsefire_Haste_16000_dpi_negru-rosu_11_.jpg",
+     "listing": "https://altex.ro/mouse-gaming-hyperx-pulsefire-haste-16000-dpi-negru-rosu/cpd/MOU4P5E3AA/"
+    },
+    {
+     "url": "https://www.hpstore.com.tr/hyperx-pulsefire-haste-kablolu-siyahkirmizi-oyuncu-mouse-4p5e3aa-13334-16-B.jpg",
+     "listing": "https://www.hpstore.com.tr/hyperx-pulsefire-haste-kablolu-siyah/kirmizi-oyuncu-mouse-4p5e3aa"
+    }
+   ]
+  }
+ ]
+}

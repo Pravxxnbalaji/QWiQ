@@ -1,0 +1,14 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');
+const js=name=>fs.readFileSync('public/'+name+'.js','utf8');
+const select={dataset:{},value:'3M',replaceChildren(...opts){this.opts=opts;this.value=''}};
+const hints={replaceChildren(...opts){this.opts=opts}};
+const env={window:{},document:{getElementById:()=>hints},Option:class{constructor(label,value){this.value=value}}};
+vm.runInNewContext(js('catalog')+';const catalog=window.QWIQ_CATALOG;'+js('qwiq-discovery').split('function q14Search')[0]+js('app').slice(js('app').indexOf('function matchingBrands')),env);
+const matches=env.q14Results('mobiles');
+assert(matches.length>0&&matches.every(p=>p.category==='Smartphones'));
+env.matchingBrands(select,matches,{id:'search'});
+assert.equal(select.value,'');
+assert.deepEqual(select.opts.map(o=>o.value),['','Apple','Google','Motorola','OnePlus','Realme','Redmi','Samsung']);
+assert(hints.opts.some(o=>o.value.includes('iPhone 15')));
+for(const item of hints.opts)assert(env.q14Results(item.value).length>0);
+console.log('PASS mobile brands, model suggestions and direct lookup');

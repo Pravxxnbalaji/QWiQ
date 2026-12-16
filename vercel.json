@@ -1,0 +1,69 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "framework": null,
+ "regions": [
+  "sin1"
+ ],
+ "buildCommand": "node import-photos.cjs",
+ "outputDirectory": "public",
+ "functions": {
+  "api/index.py": {
+   "maxDuration": 60,
+   "includeFiles": "{public/**,account_db.py,management_db.py,commerce.py,intelligence.py,agent.py,password_policy.py,security.py,cloud_db.py,member_sessions.py,real_auth.py,google_login.py,conversation_ai.py,tracking.py}"
+  }
+ },
+ "rewrites": [
+  {
+   "source": "/api/:route*",
+   "destination": "/api/index?route=:route*"
+  },
+  {
+   "source": "/media/:id",
+   "destination": "/api/index?route=media/:id"
+  },
+  {
+   "source": "/healthz",
+   "destination": "/api/index?route=healthz"
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "Content-Security-Policy",
+     "value": "default-src 'self'; script-src 'self' https://maps.googleapis.com https://maps.gstatic.com https://accounts.google.com/gsi/client; style-src https://fonts.googleapis.com https://accounts.google.com/gsi/style 'self' 'unsafe-inline'; img-src 'self' https://assets.ajio.com https://images.squarespace-cdn.com https://imagescdn.pantaloons.com https://lsco.scene7.com https://media.hypedc.com https://rukminim1.flixcart.com https://s.shopsector.com https://backend.paiinternational.in https://camelbak.com.au https://cdn.moglix.com https://cdn.pacifiko.com https://cdn.vseinstrumenti.ru https://cellphones.com.vn https://comptechdirect.com https://d2e6ccujb3mkqf.cloudfront.net https://d2xjmi1k71iy2m.cloudfront.net https://image.ceneostatic.pl https://images.crutchfieldonline.com https://images.tcdn.com.br https://in.store.asus.com https://jp.stanley1913.com https://makerbazar.in https://mallcdn.gjirafamall.tech https://media-www.sportchek.ca https://microless.com https://naylampmechatronics.com https://piaustralia.com.au https://pt.farnell.com https://rajguruelectronics.com https://shop.r10s.jp https://static.ticimax.cloud https://static01.galaxus.com https://www.atelierultau.ro https://www.ikea.com https://www.incehesap.com https://www.komplettbedrift.no https://www.stanleytools.com.au https://www.tunisianet.com.tn https://xstore.md https://8f08a8-hoss.akinoncloudcdn.com https://alex.com.py https://allthingstennis.co.uk https://api.priceinkenya.com https://apteka.puls.bg https://assets.thenorthface.com https://bf1af2.akinoncloudcdn.com https://buildhub.in https://buyindiankitchen.com https://ca.hyperx.com https://cdn-tp2.mozu.com https://cdn.bmstores.co.uk https://cdn.cs.1worldsync.com https://cdn.fcglcdn.com https://cdn.grupoelcorteingles.es https://cdn.mwave.com.au https://cdn.tirabeauty.com https://chicagocitysports.com https://content1.rozetka.com.ua https://crocs.com.my https://dam.elcorteingles.es https://desigourmet.es https://ecommerce.datablitz.com.ph https://i5.walmartimages.ca https://images.apollo247.in https://images.freshop.ncrcloud.com https://images.philips.com https://images.thimbletoys.com https://images.vegnonveg.com https://img.drz.lazcdn.com https://jansport.co.za https://jetzt-kommt-kurth.de https://kmartau.mo.cloudinary.net https://lcdn.mediagalaxy.ro https://mdcomputers.in https://media-ik.croma.com https://media.herschel.com.au https://media.pichau.com.br https://media.power-cdn.net https://myborosil.com https://noahsports.in https://oceanrobotix.com https://osullivanspharmacy.ie https://p.jarcomputers.com https://prod-spinneys-cdn-new.azureedge.net https://productimages.microcenter.com https://reebok.com.au https://res.plaisio.gr https://rukminim2.flixcart.com https://s3-ap-southeast-2.amazonaws.com https://shopatsc.com https://static.martview.com https://static.skyassets.com https://static.wixstatic.com https://store.gorecell.ca https://thumbnail.image.rakuten.co.jp https://vasanthandco.in https://whcamera.com https://wulffsupplies.com https://www.alkirtas.com https://www.alternate.es https://www.appalachianoutfitters.com https://www.bargainchemist.co.nz https://www.birkenstock.com https://www.books2door.com https://www.canon.ca https://www.castlecameras.co.uk https://www.consortium.co.uk https://www.crocs.co.nz https://www.dateks.lv https://www.dermokozmetika.com.tr https://www.faber-castell.it https://www.futbolemotion.com https://www.gameshopasia.com https://www.garminbrasil.com.br https://www.jbl.com.ph https://www.jbl.es https://www.jerrysartarama.com https://www.jiomart.com https://www.kimstore.com https://www.laptopsdirect.co.uk https://www.manelsanchez.com https://www.mynavyexchange.com https://www.niviasports.com https://www.onlinebookstorepk.com https://www.pelenka.hu https://www.quill.com https://www.rasoishop.com https://www.reebok.eu https://www.spelexperten.com https://www.sportswing.in https://www.starquik.com https://www.workoutforless.co.uk https://www.worldshop.eu https://altussv.com https://amazfit.com.my https://apnidukaan.com https://ar-sa.sssports.com https://artscameras.com https://assets.adidas.com https://atozhomeappliances.com https://bizweb.dktcdn.net https://cdn-images.av-iq.com https://cdn.cimri.io https://cdn.dmart.in https://cdn.jiostore.online https://cdn.mauser.pt https://cdn.mos.cms.futurecdn.net https://cdn.neowin.com https://cdn.rubbermonkey.com https://cdn.salla.sa https://cdn.tanguay.ca https://cdn11.bigcommerce.com https://cf.shopee.co.th https://contents.mediadecathlon.com https://ddtech.mx https://f00.esfr.pl https://gibbyselectronicsupermarket.ca https://hyperx.com https://i.pinimg.com https://i5.walmartimages.com https://image.biccamera.com https://images.samsung.com https://imagescdn.thecollective.in https://imageservice.asgoodasnew.com https://img-prd-pim.poorvika.com https://img.brandshop.ru https://img.mezha.ua https://img14.360buyimg.com https://ipowerresale.com https://it.amazfit.com https://jblonlinestore.com.my https://kicktheory.com https://lcdn.altex.ro https://macfinder.co.uk https://mahajanelectronics.com https://media.sivasdescalzo.com https://multimedia.bbycastatic.ca https://net2world.se https://notebookspec.com https://res.cloudinary.com https://robocraze.com https://rukmini1.flixcart.com https://s3n.cashify.in https://sitem.ssgcdn.com https://spectrum.ieee.org https://store-usa.arduino.cc https://thepihut.com https://tw.amazfit.com https://www.123tinta.es https://www.audiophil-foto.de https://www.az-delivery.uk https://www.bfgcdn.com https://www.bigw.com.au https://www.casio.com https://www.cf-dam.vbs.versuni.com https://www.gamers-stop.com https://www.hpstore.com.tr https://www.jbhifi.co.nz https://www.jbhifi.com.au https://www.jbl.com.mx https://www.kjell.com https://www.logitechstore.com.br https://www.motabhaielectronics.com https://www.nike.ae https://www.prodirectsport.com https://www.samsungmobilepress.com https://www.teltarif.de https://www.wootware.co.za https://zintec.pe https://tile.openstreetmap.org https://auroragift.com https://cdn-shop.adafruit.com https://cdn.awsli.com.br https://cdn.grofers.com https://cdn.shopify.com https://core-electronics.com.au https://cremasymas.mx https://data.clickforshop.it https://digiwarestore.com https://down-br.img.susercontent.com https://down-my.img.susercontent.com https://gigatron.rs https://gomagcdn.ro https://hamleys.al https://i.ebayimg.com https://i1.adis.ws https://i5.samsclubimages.com https://image-api.kremmania.hu https://image01-eu.oneplus.net https://images-static.nykaa.com https://images.activefitnessstore.com https://images.puma.com https://images.puma.net https://img.drogaraia.com.br https://img.hwahae.co.kr https://instamart-media-assets.swiggy.com https://m.media-amazon.com https://mastech.bg https://media.cdn.kaufland.de https://media.karousell.com https://media.s-bol.com https://parnellbabyboutique.co.nz https://photo.i-run.com https://pimcdn.sharafdg.com https://pisces.bbystatic.com https://product.hstatic.net https://redragonshop.com https://rezised-images.knhbt.cz https://romiselectronics.com https://shop.silocitylabs.com https://skybags.co.in https://storage.googleapis.com https://thumblr.uniid.it https://uk.hyperx.com https://wayupsports.com https://www.bbassets.com https://www.cameraworld.co.uk https://www.firstshop.co.za https://www.gonoise.com https://www.indianhobbycenter.com https://www.kamera-express.lu https://www.pakronics.com.au https://www.pbtech.co.nz https://www.pigeonbaby.com.au https://www.portronics.com https://www.proshop.se https://www.techly.com https://www.ucgenmarket.com https://www.wentronic.com https://*.googleapis.com https://*.gstatic.com https://*.google.com data: blob:; connect-src 'self' https://router.project-osrm.org https://*.googleapis.com https://*.gstatic.com https://api.bigdatacloud.net https://accounts.google.com/gsi/; frame-src https://www.youtube-nocookie.com https://accounts.google.com/gsi/ https://www.openstreetmap.org; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'; worker-src 'self' blob:; manifest-src 'self'"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "no-referrer"
+    },
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "X-Frame-Options",
+     "value": "DENY"
+    },
+    {
+     "key": "Permissions-Policy",
+     "value": "camera=(self), geolocation=(self), microphone=(self)"
+    },
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex, nofollow"
+    }
+   ]
+  },
+  {
+   "source": "/sw.js",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    }
+   ]
+  }
+ ]
+}
