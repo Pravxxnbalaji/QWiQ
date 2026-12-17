@@ -6,6 +6,14 @@
 
 QWiQ is a full-stack shopping demo built with FastAPI, PostgreSQL and browser JavaScript. Search 221 products across 27 categories, assemble an outfit within a budget, or follow a simulated delivery from dispatch to your selected entrance.
 
+## Android download
+
+**[Download QWiQ.apk](https://raw.githubusercontent.com/Pravxxnbalaji/QWiQ/main/android/QWiQ.apk)** · [SHA-256 checksum](android/QWiQ.apk.sha256)
+
+On Android 7 or newer, download the file and tap it to install. The launcher opens the live storefront in your default browser and requires internet access. It requests no Android permissions. Camera and location prompts are handled by the browser.
+
+To verify the downloaded package from the repository root, run `python android/verify.py android/QWiQ.apk`. The builder generates a fresh signing key each time, so a separate local build cannot update this APK in place.
+
 ## Try it
 
 - Search for **mobiles under 10000**. The brand menu follows the results.

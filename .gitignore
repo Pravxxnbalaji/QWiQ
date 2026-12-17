@@ -19,3 +19,5 @@ data/
 *.zip
 node_modules/
 private-snapshots/
+
+!android/QWiQ.apk
